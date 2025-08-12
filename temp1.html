@@ -1,0 +1,598 @@
+"use client";
+import React, { useRef, useState } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+
+const slides = [
+  {
+    image: "images/home/choose1.webp",
+    title: "Pioneering India's\nCommercial EV Revolution",
+  },
+  {
+    image: "images/home/choose1.webp",
+    title: "Pioneering India's\nCommercial EV Revolution",
+  },
+  {
+    image: "images/home/choose1.webp",
+    title: "Pioneering India's\nCommercial EV Revolution",
+  },
+];
+
+export default function Choose() {
+
+  return ( <section className="choose_section">
+    <div className="container">
+      <div className="section_top_content fs-22">
+        <h2 className="fs-56">Choose Your Drive</h2>
+      </div>
+      <ul className="fs-20 flex scrollbar">
+        <li>
+          <a
+            href="javascript:void(0)"
+            className="choose-a active"
+            data-id="lab1"
+          >
+            Three Wheeler
+          </a>
+        </li>
+        <li>
+          <a href="javascript:void(0)" className="choose-a " data-id="lab2">
+            Four Wheeler
+          </a>
+        </li>
+      </ul>
+      <div className="choose_tab active" data-id="lab1">
+        <div className="choose_box_top">
+          <div className="swiper choose_slider">
+            <div className="swiper-wrapper">
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+
+
+          <div className="button_swiper_box">
+            <div className="choose_btn choose-button-prev">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width={12}
+                height={22}
+                viewBox="0 0 12 22"
+                fill="none"
+              >
+                <path
+                  d="M0.000235074 11.0108C0.000235063 11.261 0.0958657 11.5114 0.286884 11.7025L10.0702 21.4857C10.4524 21.868 11.0715 21.868 11.4535 21.4857C11.8356 21.1035 11.8358 20.4844 11.4535 20.1024L2.36192 11.0108L11.4535 1.91919C11.8358 1.5369 11.8358 0.917866 11.4535 0.535828C11.0712 0.153791 10.4522 0.153545 10.0702 0.535828L0.286884 10.3191C0.0958657 10.5101 0.000235085 10.7606 0.000235074 11.0108Z"
+                  fill="black"
+                  fillOpacity="0.6"
+                />
+              </svg>
+            </div>
+            <div className="choose_btn choose-button-next">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width={13}
+                height={22}
+                viewBox="0 0 13 22"
+                fill="none"
+              >
+                <path
+                  d="M12.239 11.0108C12.239 11.261 12.1434 11.5114 11.9524 11.7025L2.16909 21.4857C1.78681 21.868 1.16777 21.868 0.785735 21.4857C0.403698 21.1035 0.403453 20.4844 0.785735 20.1024L9.87734 11.0108L0.785734 1.91919C0.403452 1.5369 0.403452 0.917866 0.785734 0.535828C1.16802 0.153791 1.78705 0.153545 2.16909 0.535828L11.9524 10.3191C12.1434 10.5101 12.239 10.7606 12.239 11.0108Z"
+                  fill="black"
+                  fillOpacity="0.6"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        {/* <div class="choose_bottome_btn">
+                  <a href="#" class="primary_btn_outline">
+                      <span>View All</span>
+                  </a>
+              </div> */}
+      </div>
+
+
+
+
+
+
+      <div className="choose_tab" data-id="lab2">
+        <div className="choose_box_top">
+          <div className="swiper choose_slider">
+            <div className="swiper-wrapper">
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+
+
+
+              <div className="swiper-slide">
+                <div className="choose_box">
+                  <div className="choose_img">
+                    <img src="images/home/choose1.webp" alt="" />
+                  </div>
+                  <div className="fs-18 choose_content">
+                    <h3 className="fs-28">Euler HiLoad EV 1</h3>
+                    <h3 className="Km fs-22">
+                      <span>50 Km </span>in <span>15 minutes</span> Fast Charge
+                    </h3>
+                    <h3 className="Km fs-22">
+                      <span>110+km*</span> RealRange™
+                    </h3>
+                    <span className="fs-24 prise_box">
+                      <span className="prise_icon">
+                        <i className="fa fa-inr" aria-hidden="true" />
+                      </span>
+                      4,43,000*
+                    </span>
+                    <p>(Ex-showroom Delhi)</p>
+                    <div className="choose_card_btn">
+                      <a href="#" className="fs-22 primary-btn">
+                        <span>Explore More</span>
+                        <span className="explore_icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width={8}
+                            height={13}
+                            viewBox="0 0 8 13"
+                            fill="none"
+                          >
+                            <path
+                              d="M7.375 6.5C7.375 6.64386 7.32002 6.78785 7.21019 6.89768L1.58522 12.5227C1.36542 12.7424 1.0095 12.7424 0.789847 12.5227C0.570192 12.3029 0.570051 11.9469 0.789847 11.7273L6.01713 6.5L0.789846 1.27271C0.570051 1.05292 0.570051 0.696995 0.789846 0.47734C1.00964 0.257685 1.36556 0.257544 1.58522 0.47734L7.21019 6.10231C7.32002 6.21214 7.375 6.35614 7.375 6.5Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+
+
+
+
+          <div className="button_swiper_box">
+            <div className="choose_btn choose-button-prev">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width={12}
+                height={22}
+                viewBox="0 0 12 22"
+                fill="none"
+              >
+                <path
+                  d="M0.000235074 11.0108C0.000235063 11.261 0.0958657 11.5114 0.286884 11.7025L10.0702 21.4857C10.4524 21.868 11.0715 21.868 11.4535 21.4857C11.8356 21.1035 11.8358 20.4844 11.4535 20.1024L2.36192 11.0108L11.4535 1.91919C11.8358 1.5369 11.8358 0.917866 11.4535 0.535828C11.0712 0.153791 10.4522 0.153545 10.0702 0.535828L0.286884 10.3191C0.0958657 10.5101 0.000235085 10.7606 0.000235074 11.0108Z"
+                  fill="black"
+                  fillOpacity="0.6"
+                />
+              </svg>
+            </div>
+            <div className="choose_btn choose-button-next">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width={13}
+                height={22}
+                viewBox="0 0 13 22"
+                fill="none"
+              >
+                <path
+                  d="M12.239 11.0108C12.239 11.261 12.1434 11.5114 11.9524 11.7025L2.16909 21.4857C1.78681 21.868 1.16777 21.868 0.785735 21.4857C0.403698 21.1035 0.403453 20.4844 0.785735 20.1024L9.87734 11.0108L0.785734 1.91919C0.403452 1.5369 0.403452 0.917866 0.785734 0.535828C1.16802 0.153791 1.78705 0.153545 2.16909 0.535828L11.9524 10.3191C12.1434 10.5101 12.239 10.7606 12.239 11.0108Z"
+                  fill="black"
+                  fillOpacity="0.6"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div className="choose_bottome_btn">
+          <a href="#" className="primary_btn_outline">
+            <span>View All</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  );
+}
